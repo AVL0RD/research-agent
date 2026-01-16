@@ -1,0 +1,14 @@
+# Virtual environment
+venv/
+
+# Environment variables (contains API keys!)
+.env
+.env.local
+.env.local
+
+# Python cache
+__pycache__/
+*.pyc
+
+Questions.md
+research_agent_guide.md
